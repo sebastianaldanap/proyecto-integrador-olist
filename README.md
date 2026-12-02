@@ -61,7 +61,7 @@ La regla general es **conservar los datos dudosos y marcarlos**, en lugar de bor
 
 
 ## DASHBOARD
-Con los datos limpios se realizo un dashboard para observar el avance del negocio respecto a sus ventas.
+Con los datos limpios se realizo un dashboard para observar el avance del negocio respecto a sus ventas. 
 
 ![docs](./docs/imagen-dashboard.jpeg)
 
