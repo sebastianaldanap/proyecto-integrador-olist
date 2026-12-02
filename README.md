@@ -57,3 +57,13 @@ La regla general es **conservar los datos dudosos y marcarlos**, en lugar de bor
 - Las ventas se calculan **solo con pedidos entregados**: los cancelados, no disponibles y en proceso tienen pagos registrados, y sumarlos haría que las ventas salgan un 3.8% más altas.
 - Los clientes se cuentan con `customer_unique_id`, porque el identificador por pedido cuenta de más a 3,345 clientes que compraron varias veces.
 - El monto facturado es el precio más el flete, y el monto cobrado es la suma de los pagos.
+
+
+
+## DASHBOARD
+Con los datos limpios se realizo un dashboard para observar el avance del negocio respecto a sus ventas.
+
+![docs](./docs/imagen-dashboard.jpeg)
+
+
+
