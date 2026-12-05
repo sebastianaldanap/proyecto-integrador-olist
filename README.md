@@ -6,6 +6,32 @@ Proyecto grupal de análisis de datos sobre 99,441 pedidos de una tienda en lín
 
 **Carpetas:** `notebooks/` (cuadernos de Databricks), `docs/` (documentación) y `screenshots/` (capturas).
 
+## Contexto de negocio
+
+El proyecto busca seguir el desempeño de las ventas de la tienda y responder preguntas como:
+
+- ¿Cuánto se vende en total?
+- ¿Cuál es el ingreso promedio por venta?
+- ¿Cuántas unidades se venden?
+- ¿Cómo se comparan estos indicadores con el año anterior y con una meta?
+
+## Cómo fluyen los datos
+
+```mermaid
+flowchart LR
+    A["9 archivos CSV (Kaggle)"] --> B["Bronce: datos originales"]
+    B --> C["Plata: datos limpios"]
+    C --> D["Oro: modelo para el análisis"]
+    D --> E["Power BI: tablero de control"]
+    E --> F["Power Automate: alerta automática"]
+```
+
+## Cómo repetir la carga y el análisis de calidad
+
+1. Descargar el dataset desde Kaggle.
+2. En Databricks, ejecutar `notebooks/01_crear_catalogo_y_schemas`, crear el Volume `olist_proyecto.bronce.raw` y subir ahí los 9 archivos CSV. Luego, ejecutar `notebooks/02_carga_bronce`.
+3. Ejecutar `notebooks/03_eda_calidad_datos`.
+
 ---
 
 ## Carga de los datos y revisión de su calidad (EDA)
@@ -55,5 +81,3 @@ Cuando se activa una alerta de Power BI, un flujo **registra la incidencia en un
 ![Correo de alerta recibido](./screenshots/power_automate/05_correo_alerta.png)
 
 </details>
-
-Configuración y observaciones: [`docs/alerta_power_automate.md`](docs/alerta_power_automate.md).
