@@ -81,3 +81,5 @@ Cuando se activa una alerta de Power BI, un flujo **registra la incidencia en un
 ![Correo de alerta recibido](./screenshots/power_automate/05_correo_alerta.png)
 
 </details>
+
+Configuración y observaciones: [`docs/alerta_power_automate.md`](docs/alerta_power_automate.md).
