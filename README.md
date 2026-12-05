@@ -53,7 +53,7 @@ Los 9 archivos se cargaron en Databricks, en el catálogo `olist_proyecto`, como
 ## DASHBOARD
 Con los datos limpios se realizo un dashboard para observar el avance del negocio respecto a sus ventas.
 
-![docs](./docs/imagen-dashboard.jpeg) 
+![Dashboard](./screenshots/Power BI/imagen-dashboard.jpeg) 
 
 ---
 
