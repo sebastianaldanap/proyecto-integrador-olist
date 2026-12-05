@@ -53,8 +53,13 @@ Los 9 archivos se cargaron en Databricks, en el catálogo `olist_proyecto`, como
 ## DASHBOARD
 Con los datos limpios se realizo un dashboard para observar el avance del negocio respecto a sus ventas.
 
-![Dashboard](./screenshots/Power BI/imagen-dashboard.jpeg) 
+![Dashboard](./docs/imagen-dashboard---.jpeg) 
 
+Se encontró que las categorias con mayores ventas son esporte_lazer, utilidades domesticas y beleza_sauce. Con esta informacion podemos actuar en priorizar nuestras categorias de mayor ganancia y priorizar que haya mayor cantidad de stock. En el caso, del mes de septiembre que es el mes con menor venta, se podria realizar una promoción para motivar las compras durante el mes.
+
+Sobre ela calificación de los ususarios, se descubrio que el año 2018 obtuvo mejores calificaciones evidenciando el mejoramiento del servicio durante los años. Por ello, es importante seguir mejorando el servicio y atraer a más clientes.
+
+Por otro lado, se encontró que el mes donde se realizan mayores ventas es mayo, por ello se podria aumentar stock de los productos más populares y aumentar nuevos productos. Asimismo, para potenciar la compra de los productos podria ofrecerse a los clientes recurrentes un cupón para las compras de ese mes.
 ---
 
 ## Alerta automática (Power Automate)
