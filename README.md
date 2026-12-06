@@ -60,6 +60,7 @@ Se encontró que las categorias con mayores ventas son esporte_lazer, utilidades
 Sobre ela calificación de los ususarios, se descubrio que el año 2018 obtuvo mejores calificaciones evidenciando el mejoramiento del servicio durante los años. Por ello, es importante seguir mejorando el servicio y atraer a más clientes.
 
 Por otro lado, se encontró que el mes donde se realizan mayores ventas es mayo, por ello se podria aumentar stock de los productos más populares y aumentar nuevos productos. Asimismo, para potenciar la compra de los productos podria ofrecerse a los clientes recurrentes un cupón para las compras de ese mes.
+
 ---
 
 ## Alerta automática (Power Automate)
